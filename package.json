@@ -59,17 +59,17 @@
     "smoke": "node scripts/smoke-pack.ts"
   },
   "dependencies": {
-    "commander": "15.0.0",
+    "commander": "15.1.0",
     "yaml": "2.9.1",
     "zod": "4.6.7"
   },
   "devDependencies": {
     "@apple/app-store-server-library": "3.1.0",
-    "@biomejs/biome": "2.6.3",
-    "@types/node": "24.19.2",
-    "@vitest/coverage-v8": "5.0.5",
-    "prettier": "3.9.10",
+    "@biomejs/biome": "2.6.9",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "prettier": "3.10.1",
     "typescript": "7.0.2",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
